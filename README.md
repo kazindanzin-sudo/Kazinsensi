@@ -1,0 +1,2 @@
+# Kazinsensi
+Gerador de sensibilidade 
